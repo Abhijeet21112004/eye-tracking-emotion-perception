@@ -1,0 +1,29 @@
+# Stimuli from the Karolinska Directed Emotional Faces (KDEF) database.
+# KDEF is licensed for research use and may not be redistributed, and the
+# images are photographs of identifiable people. Obtain it directly from
+# https://kdef.se/ instead.
+images/
+report_images/
+outputs/fig_*.png
+
+# Eye-tracking recordings from the study participants: not ours to publish.
+data/
+
+# Per-trial and per-participant exports derived from those recordings.
+outputs/Set_X.csv
+outputs/fixations_long.csv
+outputs/saccades_long.csv
+outputs/gaze_shift_trials.csv
+outputs/drift_offsets.csv
+
+# Facial landmark coordinates measured on the KDEF images.
+outputs/face_regions.csv
+
+# Course handout and report documents (the reports embed the KDEF faces).
+*.pdf
+*.docx
+Set_X.pdf
+
+__pycache__/
+*.pyc
+.venv/

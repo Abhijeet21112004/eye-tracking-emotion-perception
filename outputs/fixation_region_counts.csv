@@ -1,0 +1,21 @@
+emotion,region,n,pct_of_all,pct_of_eyes_nose_mouth
+Happy,Eyes,213,37.0,45.9
+Happy,Nose,141,24.5,30.4
+Happy,Mouth,110,19.1,23.7
+Happy,Other face,37,6.4,
+Happy,Off face,75,13.0,
+Angry,Eyes,198,38.6,46.0
+Angry,Nose,145,28.3,33.7
+Angry,Mouth,87,17.0,20.2
+Angry,Other face,27,5.3,
+Angry,Off face,56,10.9,
+Neutral,Eyes,233,41.7,46.6
+Neutral,Nose,193,34.5,38.6
+Neutral,Mouth,74,13.2,14.8
+Neutral,Other face,21,3.8,
+Neutral,Off face,38,6.8,
+All,Eyes,644,39.1,46.2
+All,Nose,479,29.1,34.4
+All,Mouth,271,16.4,19.4
+All,Other face,85,5.2,
+All,Off face,169,10.3,

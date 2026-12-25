@@ -1,0 +1,33 @@
+FIXATIONS ANALYSED: 1648 of 2373 (725 already in progress at face onset excluded)
+  with onset fixations included (% per region): Eyes 36.8, Nose 33.3, Mouth 16.1, Other face 4.9, Off face 8.8
+DRIFT CORRECTION (30 participant x block offsets)
+  offset size: median 2.41 deg, range 1.02-6.08 deg
+  Fixations % per region, uncorrected -> corrected: Eyes 40.8 -> 39.1, Nose 8.4 -> 29.1, Mouth 3.3 -> 16.4, Other face 8.6 -> 5.2, Off face 38.9 -> 10.3
+  Saccade landings % per region, uncorrected -> corrected: Eyes 37.9 -> 33.7, Nose 9.6 -> 28.1, Mouth 4.5 -> 16.9, Other face 7.3 -> 6.9, Off face 40.8 -> 14.3
+FIXATIONS
+  Region x emotion (eyes/nose/mouth only, pooled events): chi2(4) = 14.85, p = 0.0050, Cramer's V = 0.073
+  % on eyes: Friedman chi2(2) = 6.20, p = 0.045 (n = 10 participants; Happy 35.8%, Angry 38.5%, Neutral 41.0%)
+  % on nose: Friedman chi2(2) = 5.60, p = 0.061 (n = 10 participants; Happy 25.8%, Angry 28.7%, Neutral 32.8%)
+  % on mouth: Friedman chi2(2) = 0.80, p = 0.670 (n = 10 participants; Happy 17.4%, Angry 16.1%, Neutral 14.8%)
+SACCADE LANDINGS
+  Region x emotion (eyes/nose/mouth only, pooled events): chi2(4) = 9.52, p = 0.0493, Cramer's V = 0.064
+  % on eyes: Friedman chi2(2) = 3.23, p = 0.199 (n = 10 participants; Happy 30.2%, Angry 31.8%, Neutral 38.1%)
+  % on nose: Friedman chi2(2) = 1.40, p = 0.497 (n = 10 participants; Happy 25.2%, Angry 26.7%, Neutral 30.5%)
+  % on mouth: Friedman chi2(2) = 2.00, p = 0.368 (n = 10 participants; Happy 17.8%, Angry 19.1%, Neutral 15.3%)
+ADDITIONAL ANALYSIS: shift in gaze from 0-300 ms to 500-1000 ms (867 trials)
+  eyes shift (points): Friedman chi2(2) = 5.40, p = 0.067 (n = 10 participants; Happy -1.9 pts, Angry 5.9 pts, Neutral 8.3 pts)
+    eyes Happy vs Neutral: W = 9.0, p = 0.064 (mean difference -10.2 points)
+    eyes Angry vs Neutral: W = 24.0, p = 0.770 (mean difference -2.4 points)
+    eyes Happy vs Angry: W = 7.0, p = 0.037 (mean difference -7.8 points)
+    LMM eyes_late ~ emotion + eyes_early + (1|participant): Happy vs Neutral b = -8.7 points, 95% CI [-13.9, -3.4], p = 0.0012
+    LMM eyes_late ~ emotion + eyes_early + (1|participant): Angry vs Neutral b = -4.3 points, 95% CI [-9.6, 1.1], p = 0.1186
+  mouth shift (points): Friedman chi2(2) = 0.20, p = 0.905 (n = 10 participants; Happy 0.9 pts, Angry 4.1 pts, Neutral 4.1 pts)
+    mouth Happy vs Neutral: W = 22.0, p = 0.625 (mean difference -3.2 points)
+    mouth Angry vs Neutral: W = 22.0, p = 0.625 (mean difference -0.0 points)
+    mouth Happy vs Angry: W = 23.0, p = 0.695 (mean difference -3.2 points)
+    LMM mouth_late ~ emotion + mouth_early + (1|participant): Happy vs Neutral b = +1.1 points, 95% CI [-2.7, 5.0], p = 0.5624
+    LMM mouth_late ~ emotion + mouth_early + (1|participant): Angry vs Neutral b = +3.0 points, 95% CI [-0.9, 6.9], p = 0.1353
+MOUTH FIXATIONS BY MOUTH STATE (% of fixations, pooled)
+  Happy: Open 19.3% (n = 373), Closed 18.7% (n = 203)
+  Angry: Open 20.0% (n = 245), Closed 14.2% (n = 268)
+  Neutral: Open 13.1% (n = 260), Closed 13.4% (n = 299)
